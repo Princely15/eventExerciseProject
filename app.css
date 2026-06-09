@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: bisque;
+}
+
+#box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  background-color: gray;
+  cursor: pointer;
+  border: rgb(255, 255, 255), 2px, solid;
+}
+
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button:hover{
+    color: rgb(255, 255, 255);
+    background-color: black;
+    transition: 1s ease-in;
+}
